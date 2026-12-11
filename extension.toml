@@ -1,0 +1,15 @@
+id = "nexsim-vhdl"
+name = "Nexsim VHDL"
+description = "VHDL language support powered by nex-lsp"
+version = "0.2.94"
+schema_version = 1
+authors = ["Nexsim <https://nexsim.dev>"]
+repository = "https://github.com/matricy/nexsim-zed"
+
+[language_servers.nex-lsp]
+name = "Nexsim VHDL LSP"
+languages = ["VHDL"]
+
+[grammars.vhdl]
+repository = "https://github.com/jpt13653903/tree-sitter-vhdl"
+rev = "9227191efb27264fd10544936126a26cb21522da"
