@@ -4,7 +4,7 @@ VHDL language support for Zed powered by [`nex-lsp`](https://github.com/matricy/
 
 ## Features
 
-- Tree-sitter VHDL syntax highlighting (`jpt13653903/tree-sitter-vhdl`)
+- Tree-sitter VHDL syntax highlighting via [`tree-sitter-vhdl`](https://github.com/jpt13653903/tree-sitter-vhdl)
 - Live syntax, semantic, and cross-file diagnostics
 - Hover documentation, Go to Definition, Find References, Document Highlights, and Rename
 - Scope- and package-aware completion, Document Symbols, Semantic Tokens, and Folding Ranges
@@ -31,18 +31,6 @@ To use a custom binary path, add to Zed's `settings.json`:
       "binary": {
         "path": "/path/to/nex-lsp"
       }
-    }
-  }
-}
-```
-
-If you also have another VHDL language server installed (such as `vhdl_ls`), disable it in `settings.json` to avoid duplicate diagnostics:
-
-```json
-{
-  "languages": {
-    "VHDL": {
-      "language_servers": ["nex-lsp", "!vhdl_ls"]
     }
   }
 }
