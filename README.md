@@ -2,6 +2,18 @@
 
 VHDL language support for Zed powered by [`nex-lsp`](https://github.com/matricy/nexsim-releases/wiki/nex-lsp) from [Nexsim](https://nexsim.dev).
 
+## About Nexsim
+
+**Nexsim** is a modern, unified EDA toolchain built for zero-friction hardware development — write HDL, simulate, verify, share, and iterate quickly from your editor, CLI, CI, web, or desktop, with workflows designed for both engineers and AI agents.
+
+`nex-lsp` brings Nexsim's language services directly into the editor you already use, or pairs with the full Nexsim platform at [nexsim.dev](https://nexsim.dev).
+
+## Language Support & Status
+
+Full IEEE 1076-2008 coverage is not complete yet and is actively being expanded, so expect some unimplemented constructs to surface as informational diagnostics along the way. `nex-lsp` shares its VHDL front end with the Nexsim simulator, meaning every release brings new language features to both your editor and simulations at once.
+
+See [Supported VHDL Features](https://nexsim.dev/docs/reference/supported-features/) and [Known Limitations](https://nexsim.dev/docs/reference/limitations/) for current coverage.
+
 ## Features
 
 - Tree-sitter VHDL syntax highlighting via [`tree-sitter-vhdl`](https://github.com/jpt13653903/tree-sitter-vhdl)
