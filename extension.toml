@@ -1,5 +1,5 @@
-id = "nexsim-vhdl"
-name = "Nexsim VHDL"
+id = "nexsim-vhdl-lsp"
+name = "Nexsim VHDL LSP"
 description = "VHDL language support powered by nex-lsp"
 version = "0.2.96"
 schema_version = 1

@@ -1,5 +1,5 @@
 [package]
-name = "nexsim-zed"
+name = "nexsim-vhdl-lsp"
 version = "0.2.96"
 edition = "2024"
 publish = false

@@ -14,7 +14,7 @@ VHDL language support for Zed powered by [`nex-lsp`](https://github.com/matricy/
 ## Install
 
 1. Install Zed's **VHDL** extension for `.vhd`/`.vhdl` file recognition and syntax highlighting.
-2. Open Zed **Extensions** (`Cmd+Shift+X` / `Ctrl+Shift+X`) and install **Nexsim VHDL**.
+2. Open Zed **Extensions** (`Cmd+Shift+X` / `Ctrl+Shift+X`) and install **Nexsim VHDL LSP**.
 3. Open any `.vhd` or `.vhdl` file — `nex-lsp` downloads automatically if it is not already on your `PATH`.
 
 ## Configuration
