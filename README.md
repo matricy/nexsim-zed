@@ -2,21 +2,10 @@
 
 VHDL language support for Zed powered by [`nex-lsp`](https://github.com/matricy/nexsim-releases/wiki/nex-lsp) from [Nexsim](https://nexsim.dev).
 
-## About Nexsim
-
-**Nexsim** is a modern, unified EDA toolchain built for zero-friction hardware development — write HDL, simulate, verify, share, and iterate quickly from your editor, CLI, CI, web, or desktop, with workflows designed for both engineers and AI agents.
-
-`nex-lsp` brings Nexsim's language services directly into the editor you already use, or pairs with the full Nexsim platform at [nexsim.dev](https://nexsim.dev).
-
-## Language Support & Status
-
-Full IEEE 1076-2008 coverage is not complete yet and is actively being expanded, so expect some unimplemented constructs to surface as informational diagnostics along the way. `nex-lsp` shares its VHDL front end with the Nexsim simulator, meaning every release brings new language features to both your editor and simulations at once.
-
-See [Supported VHDL Features](https://nexsim.dev/docs/reference/supported-features/) and [Known Limitations](https://nexsim.dev/docs/reference/limitations/) for current coverage.
+> **Early Access — Active Development:** Full IEEE 1076-2008 coverage is not complete yet, so some unimplemented VHDL constructs will surface as informational diagnostics ([Supported Features](https://nexsim.dev/docs/reference/supported-features/) · [Known Limitations](https://nexsim.dev/docs/reference/limitations/)). `nex-lsp` is built on the same VHDL front end as the [Nexsim](https://nexsim.dev) simulator — part of a unified modern EDA toolchain for engineers and AI agents — so language coverage expands across your editor and simulations together with every release.
 
 ## Features
 
-- Tree-sitter VHDL syntax highlighting via [`tree-sitter-vhdl`](https://github.com/jpt13653903/tree-sitter-vhdl)
 - Live syntax, semantic, and cross-file diagnostics
 - Hover documentation, Go to Definition, Find References, Document Highlights, and Rename
 - Scope- and package-aware completion, Document Symbols, Semantic Tokens, and Folding Ranges
@@ -24,8 +13,9 @@ See [Supported VHDL Features](https://nexsim.dev/docs/reference/supported-featur
 
 ## Install
 
-1. Open Zed **Extensions** (`Cmd+Shift+X` / `Ctrl+Shift+X`) and install **Nexsim VHDL**.
-2. Open any `.vhd` or `.vhdl` file — `nex-lsp` downloads automatically if it is not already on your `PATH`.
+1. Install Zed's **VHDL** extension for `.vhd`/`.vhdl` file recognition and syntax highlighting.
+2. Open Zed **Extensions** (`Cmd+Shift+X` / `Ctrl+Shift+X`) and install **Nexsim VHDL**.
+3. Open any `.vhd` or `.vhdl` file — `nex-lsp` downloads automatically if it is not already on your `PATH`.
 
 ## Configuration
 
@@ -34,10 +24,15 @@ See [Supported VHDL Features](https://nexsim.dev/docs/reference/supported-featur
 2. `nex-lsp` on `PATH`
 3. Automatic download from [matricy/nexsim-releases](https://github.com/matricy/nexsim-releases/releases/latest)
 
-To use a custom binary path, add to Zed's `settings.json`:
+To use only `nex-lsp` for VHDL files (or configure a custom binary path), add to Zed's `settings.json`:
 
 ```json
 {
+  "languages": {
+    "VHDL": {
+      "language_servers": ["nex-lsp"]
+    }
+  },
   "lsp": {
     "nex-lsp": {
       "binary": {
